@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; manifest-src 'self'; worker-src 'self'; connect-src 'self' https://api.github.com https://api.open-meteo.com https://geocoding-api.open-meteo.com https://world.openfoodfacts.org https://search.openfoodfacts.org; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Ajanda 2027</title>
+<meta name="description" content="Kişisel günlük ajanda">
+<meta name="theme-color" content="#0a1316">
+<meta name="apple-mobile-web-app-title" content="Ajanda">
+<script src="theme.js"></script>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="app.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple.png">
+</head>
+<body>
+<header class="top"><a class="brand" href="#/gun"><span class="mark" aria-hidden="true">27</span>Ajanda</a>
+<button class="sync" id="sync" type="button"></button>
+<button id="fab" type="button" aria-label="Hızlı ekle">+</button>
+<a class="ib" href="#/ayarlar" aria-label="Ayarlar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.2 2.2M16.2 16.2l2.2 2.2M5.6 18.4l2.2-2.2M16.2 7.8l2.2-2.2"/></svg></a></header>
+<nav id="nav" aria-label="Bölümler"></nav>
+<main id="main"><p class="muted">Yükleniyor…</p></main>
+<dialog id="sheet"></dialog>
+<div id="toast" role="status"></div>
+<noscript>Bu uygulama JavaScript gerektirir.</noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
